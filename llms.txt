@@ -1,0 +1,23 @@
+# BibleKeep
+
+> BibleKeep is an iPhone app (iOS 17.0 or later) of daily Bible lessons for beginners. Each day you read one short passage from the Berean Standard Bible, then a plain-words teaching on what it meant then and what it asks now, one question and a prayer: about five minutes. 24 paths of 7 lessons, 168 in all, walked in any order. Every lesson is free. No account, no ads, no subscription, no data collected. English only. Not affiliated with any church or denomination. Made by one person.
+
+## Key facts
+- Platform: iPhone only, iOS 17.0 or later; works offline; no Android app
+- Price: every lesson is free; BibleKeep Plus is an optional one-time purchase (a printable keepsake PDF of kept takeaways, three more window glasses); no subscription
+- Translation: Berean Standard Bible (public domain), quoted word for word
+- Paths: The Heart of the Father; The Grace That Forgives; Learning to Rest; Teach Us to Pray; Songs for the Valley; Who Is This Man?; Learning to Love; Do Not Be Afraid; New Every Morning; Who You Are Now; Wisdom for the Week; The Stories He Told; In the Beginning; Walking Through Grief; The Waiting; The Hard Questions; The Third Day; The Fire Spreads; Out of Egypt; How to Read This Book; Shelter: Psalms for the Anxious; The Road to the Cross; The Whole Story; The Light Has Come
+- For beginners: The Whole Story (the Bible in seven days) and How to Read This Book (seven short passages about reading itself); a new reader starts on The Heart of the Father unless they choose another path in My Walk
+- New year: "Your first month" (The Whole Story · How to Read This Book · The Heart of the Father · Who Is This Man?; 28 lessons) is offered on Today from December 26 to January 31 to readers who have not started
+- Church year: season paths for Advent, Christmas, Lent (The Road to the Cross; Lent 2027 begins February 10), Easter and Pentecost; the window's light follows the season
+- No streak that resets: days walked and lessons kept only count up; missed days are never red
+- Not included: audio Bible, social features, streak penalties
+- Privacy: no account, no server; App Store privacy label Data Not Collected
+
+## Pages
+- [What is BibleKeep? Daily Bible lessons for beginners, on iPhone](https://nickminieri.github.io/biblekeep/what-is-biblekeep.html)
+- [Where to start reading the Bible if you are new to it](https://nickminieri.github.io/biblekeep/where-to-start-reading-the-bible.html)
+- [A Bible reading plan for the new year, for beginners: your first month](https://nickminieri.github.io/biblekeep/new-year-bible-reading-plan.html)
+- [A Lent devotional for beginners: The Road to the Cross, Lent 2027](https://nickminieri.github.io/biblekeep/lent-devotional.html)
+- [Main page: support, terms, privacy](https://nickminieri.github.io/biblekeep/)
+- [App Store](https://apps.apple.com/app/id6794950894)
